@@ -12,4 +12,4 @@
 * Bruno Tudor
 * Marko Vukadin
 
-**Nastavnik:** Vlado Sruk
+**Nastavnik:** Goran Rajić
