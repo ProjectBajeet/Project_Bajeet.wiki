@@ -51,7 +51,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 
 | Aktivnost                          | Jelena Glasovac | Mauro Mohorovičić | Lovre Rančev | Bruno Ševčenko | Bruno Tudor | Marko Vukadin |
 |:-----------------------------------|:----------------|:------------------|:-------------|:---------------|:------------|:--------------|
-| Upravljanje projektom              | 7               | 3                 | 2            | 4              | 2           | 2             |
+| Upravljanje projektom              | 8               | 3                 | 2            | 4              | 2           | 2             |
 | Opis projektnog zadatka            | 1               | 0                 | 0            | 4              | 0           | 0             |
 | Funkcionalni zahtjevi              | 1               | 0                 | 0            | 5              | 0           | 0             |
 | Opis pojedinih obrazaca            | 0               | 0                 | 0            | 4              | 0           | 0             |
@@ -75,9 +75,9 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Dizajn web stranica                | 1               | 0                 | 1            | 0              | 0           | 0             |
 | Izrada baze podataka               | 0               | 1                 | 0            | 0              | 0           | 0             |
 | Spajanje s bazom podataka          | 0               | 1                 | 0            | 0              | 0           | 0             |
-| Backend                            | 0               | 15                | 0            | 0              | 0           | 5             |
+| Backend                            | 0               | 65                | 0            | 0              | 0           | 5             |
 | Deploy                             | 0               | 0                 | 0            | 0              | 0           | 10            |
-| **TOTAL**                          | **24**          | **22**            | **13**       | **19**         | **2**       | **20**        |
+| **TOTAL**                          | **25**          | **72**            | **13**       | **19**         | **2**       | **20**        |
 
 # Dijagram pregleda promjena 
 
