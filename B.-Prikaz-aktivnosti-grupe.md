@@ -44,7 +44,6 @@ U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja prema predlo�
         * druga stranica dokumentacije napisana, preostaje treća stranica
     * članovi tima podsjećeni da je 1. revizija u tjednu od 11. do 15. 11. 2024.
 
-
 # Tablica aktivnosti
 
 <!--Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
@@ -88,3 +87,9 @@ Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kra
 projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
 za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
 na stavku Contributors.
+
+# Ključni izazovi i rješenja
+
+> - Zaključno
+> - Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
+> - Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
