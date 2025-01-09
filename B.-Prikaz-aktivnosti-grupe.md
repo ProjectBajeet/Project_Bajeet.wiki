@@ -64,7 +64,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Dijagram stanja                    | 0               | 0                 | 0            | 0              | 0           | 0             |
 | Dijagram aktivnosti                | 0               | 0                 | 0            | 0              | 0           | 0             |
 | Dijagram komponenti                | 0               | 0                 | 0            | 0              | 0           | 0             |
-| Korištene tehnologije i alati      | 0               | 0                 | 0            | 0              | 0           | 0             |
+| Korištene tehnologije i alati      | 3               | 0                 | 0            | 0              | 0           | 0             |
 | Ispitivanje programskog rješenja   | 0               | 0                 | 0            | 0              | 0           | 2             |
 | Dijagram razmještaja               | 0               | 0                 | 0            | 0              | 0           | 0             |
 | Upute za puštanje u pogon          | 0               | 0                 | 0            | 0              | 0           | 0             |
@@ -77,7 +77,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Spajanje s bazom podataka          | 0               | 1                 | 0            | 0              | 0           | 0             |
 | Backend                            | 0               | 65                | 0            | 0              | 0           | 5             |
 | Deploy                             | 0               | 0                 | 0            | 0              | 0           | 10            |
-| **TOTAL**                          | **25**          | **72**            | **13**       | **19**         | **2**       | **20**        |
+| **TOTAL**                          | **28**          | **72**            | **13**       | **19**         | **2**       | **20**        |
 
 # Dijagram pregleda promjena 
 
