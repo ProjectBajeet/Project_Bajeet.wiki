@@ -44,6 +44,15 @@ U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja prema predlo�
         * druga stranica dokumentacije napisana, preostaje treća stranica
     * članovi tima podsjećeni da je 1. revizija u tjednu od 11. do 15. 11. 2024.
 
+### 5. sastanak
+* Datum: 15. siječnja 2025.
+* Prisustvovali: Jelena Glasovac, Mauro Mohorovičić, Bruno Ševčenko, Bruno Tudor, Marko Vukadin
+* Teme sastanka:
+    * analiza napretka
+        * demonstracija backenda, izbor frontenda i dogovori oko daljnih unaprjeđenja
+        * rasprava i priprema za crtanje dijagrama i preostale dokumentacije
+        * planiranje rješenja problema pronađenih tjekom implementacije..
+
 # Tablica aktivnosti
 
 <!--Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
@@ -51,7 +60,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 
 | Aktivnost                          | Jelena Glasovac | Mauro Mohorovičić | Lovre Rančev | Bruno Ševčenko | Bruno Tudor | Marko Vukadin |
 |:-----------------------------------|:----------------|:------------------|:-------------|:---------------|:------------|:--------------|
-| Upravljanje projektom              | 8               | 3                 | 2            | 4              | 2           | 2             |
+| Upravljanje projektom              | 10               | 5                 | 3            | 6              | 3           | 3             |
 | Opis projektnog zadatka            | 1               | 0                 | 0            | 4              | 0           | 0             |
 | Funkcionalni zahtjevi              | 1               | 0                 | 0            | 5              | 0           | 0             |
 | Opis pojedinih obrazaca            | 0               | 0                 | 0            | 4              | 0           | 0             |
@@ -63,10 +72,10 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Dijagram razreda                   | 3               | 0                 | 0            | 0              | 0           | 0             |
 | Dijagram stanja                    | 0               | 0                 | 0            | 0              | 0           | 0             |
 | Dijagram aktivnosti                | 0               | 0                 | 0            | 0              | 0           | 0             |
-| Dijagram komponenti                | 0               | 0                 | 0            | 0              | 0           | 0             |
+| Dijagram komponenti                | 1               | 0                 | 0            | 0              | 0           | 0             |
 | Korištene tehnologije i alati      | 3               | 0                 | 0            | 0              | 0           | 0             |
 | Ispitivanje programskog rješenja   | 0               | 0                 | 0            | 0              | 0           | 2             |
-| Dijagram razmještaja               | 0               | 0                 | 0            | 0              | 0           | 0             |
+| Dijagram razmještaja               | 1               | 0                 | 0            | 0              | 0           | 0             |
 | Upute za puštanje u pogon          | 0               | 0                 | 0            | 0              | 0           | 0             |
 | Dnevnik sastajanja                 | 1               | 0                 | 0            | 0              | 0           | 0             |
 | Zaključak i budući rad             | 0               | 0                 | 0            | 0              | 0           | 0             |
@@ -77,7 +86,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Spajanje s bazom podataka          | 0               | 1                 | 0            | 0              | 0           | 0             |
 | Backend                            | 0               | 65                | 0            | 0              | 0           | 5             |
 | Deploy                             | 0               | 0                 | 0            | 0              | 0           | 10            |
-| **TOTAL**                          | **28**          | **72**            | **13**       | **20**         | **2**       | **20**        |
+| **TOTAL**                          | **32**          | **74**            | **14**       | **22**         | **3**       | **21**        |
 
 # Dijagram pregleda promjena 
 
