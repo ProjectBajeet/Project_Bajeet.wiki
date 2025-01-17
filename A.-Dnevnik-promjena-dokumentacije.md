@@ -12,7 +12,8 @@
 | 0.9.1 | Izmijenjena sekcija „Opis projektnog zadatka“ radi detaljnijeg opisa | Bruno Ševčenko | 12.11.2024. |
 |  1.0 | Restrukturiranje dokumentacije prema novom predlošku (dodan odjeljak "Analiza zahtjeva")<br>Ažuriran dijagram razreda<br>Verzija prve predaje | Bruno Ševčenko<br>Jelena Glasovac | 15.11.2024. |
 |  1.1 | Popisani alati i tehnologije korišteni prilikom rada na projektu i dodani njihovi opisi | Jelena Glasovac | 9.1.2025. |
-|  1.2 | Dodani dijagrami aktivnosti, komponenti i razmještaja, ažuriran dnevnik sastajanja i tablica aktivnosti | Jelena Glasovac | 15.1.2025. |
+|  1.2 | Dodani dijagrami aktivnosti, komponenata i razmještaja, ažuriran dnevnik sastajanja i tablica aktivnosti | Jelena Glasovac | 15.1.2025. |
+|  1.2.1 | Dodani opisi dijagrama aktivnosti, komponenata i razmještaja, ažurirana tablica aktivnosti | Jelena Glasovac | 17.1.2025. |
  
 
 
