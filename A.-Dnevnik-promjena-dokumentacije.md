@@ -15,6 +15,7 @@
 |  1.2 | Dodani dijagrami aktivnosti, komponenata i razmještaja, ažuriran dnevnik sastajanja i tablica aktivnosti | Jelena Glasovac | 15.1.2025. |
 |  1.2.1 | Dodani opisi dijagrama aktivnosti, komponenata i razmještaja, ažurirana tablica aktivnosti | Jelena Glasovac | 17.1.2025. |
 |  1.3 | Dodane upute za puštanje u pogon | Bruno Ševčenko | 17.1.2025. |
+|  1.4 | Dodan zaključak | Jelena Glasovac | 19.1.2025. |
  
 
 
