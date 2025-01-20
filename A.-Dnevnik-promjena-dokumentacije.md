@@ -16,7 +16,7 @@
 |  1.2.1 | Dodani opisi dijagrama aktivnosti, komponenata i razmještaja<br>Ažurirana tablica aktivnosti | Jelena Glasovac | 17.1.2025. |
 |  1.3 | Dodane upute za puštanje u pogon | Bruno Ševčenko | 17.1.2025. |
 |  1.4 | Dodan zaključak | Jelena Glasovac | 19.1.2025. |
-|  1.5 | Dodan implementacijski oblik<br>Dodane upute za build backenda u 8. poglavlje | Bruno Ševčenko | 20.1.2025. |
+|  1.5 | Dodan implementacijski oblik<br>Dodane upute za build backenda u 8. poglavlje<br>Dodani UCovi za lokalnu prijavu i registraciju | Bruno Ševčenko | 20.1.2025. |
  
 
 
