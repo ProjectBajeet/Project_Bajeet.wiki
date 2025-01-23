@@ -19,6 +19,7 @@
 |  1.5 | Dodan implementacijski oblik<br>Dodane upute za build backenda u 8. poglavlje<br>Dodani UCovi za lokalnu prijavu i registraciju | Bruno Ševčenko | 20.1.2025. |
 |  1.5.1 | Dodani ključni izazovi i rješenja | Jelena Glasovac | 22.1.2025. |
 |  1.6 | Dodane upute za produkcijsku konfiguraciju backenda i frontenda<br>Dodane upute za održavanje aplikacije<br>Ažuriran dijagram razreda | Bruno Ševčenko | 23.1.2025. |
+|  1.7 | Ažurirani alati i tehnologije<br>Ažurirana tablica aktivnosti | Jelena Glasovac | 23.1.2025. |
  
 
 
