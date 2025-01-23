@@ -83,10 +83,11 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Izrada početne stranice            | 0               | 0                 | 10           | 0              | 0           | 0             |
 | Dizajn web stranica                | 1               | 0                 | 1            | 0              | 0           | 0             |
 | Izrada baze podataka               | 0               | 1                 | 0            | 0              | 0           | 0             |
+| Frontend (ostalo)                  | 0               | 0                 | 0            | 0              | 15          | 5             |
 | Spajanje s bazom podataka          | 0               | 1                 | 0            | 0              | 0           | 0             |
 | Backend                            | 0               | 65                | 0            | 0              | 0           | 5             |
 | Deploy                             | 0               | 0                 | 0            | 0              | 0           | 10            |
-| **TOTAL**                          | **37**          | **74**            | **14**       | **31**         | **3**       | **21**        |
+| **TOTAL**                          | **37**          | **74**            | **14**       | **31**         | **18**      | **21**        |
 
 # Dijagram pregleda promjena 
 
