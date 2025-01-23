@@ -17,6 +17,8 @@
 |  1.3 | Dodane upute za puštanje u pogon | Bruno Ševčenko | 17.1.2025. |
 |  1.4 | Dodan zaključak | Jelena Glasovac | 19.1.2025. |
 |  1.5 | Dodan implementacijski oblik<br>Dodane upute za build backenda u 8. poglavlje<br>Dodani UCovi za lokalnu prijavu i registraciju | Bruno Ševčenko | 20.1.2025. |
+|  1.5.1 | Dodani ključni izazovi i rješenja | Jelena Glasovac | 22.1.2025. |
+|  1.6 | Dodane upute za produkcijsku konfiguraciju backenda i frontenda<br>Dodane upute za održavanje aplikacije | Bruno Ševčenko | 23.1.2025. |
  
 
 
