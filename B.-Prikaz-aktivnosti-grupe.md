@@ -87,7 +87,8 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Spajanje s bazom podataka          | 0               | 1                 | 0            | 0              | 0           | 0             |
 | Backend                            | 0               | 85                | 0            | 0              | 0           | 5             |
 | Deploy                             | 0               | 0                 | 0            | 0              | 0           | 10            |
-| **TOTAL**                          | **38**          | **94**            | **14**       | **31**         | **18**      | **21**        |
+| Izrada prezentacije projekta       | 2               | 0                 | 0            | 0              | 0           | 0             |
+| **TOTAL**                          | **40**          | **94**            | **14**       | **31**         | **18**      | **21**        |
 
 # Dijagram pregleda promjena 
 
