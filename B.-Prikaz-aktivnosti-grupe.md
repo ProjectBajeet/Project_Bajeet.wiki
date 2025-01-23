@@ -99,6 +99,10 @@ na stavku Contributors.
 
 # Ključni izazovi i rješenja
 
-Dva su ključna izazova s kojima smo se morali suočiti prilikom izrade projekta. Jedan od njih je manjak inicijative pri radu nekih članova tima i manjak suradnje. Zbog toga, komponente je teže povezivati i više se vremena gubi na popravljanje grešaka i prilagođavanje. Manji broj članova u timu i veliki nerazmjer truda uloženog među članovima tima stvara velike izazove koje nismo adekvatno riješili dovoljno brzo.
-Drugi izazov su kašnjenja izrada funkcionalnosti zbog kojih je teže poštovati vremenske rokove i veliki je napor nadoknaditi izgubljeno vrijeme netom prije predaje. Tome se ne može doskočiti naknadnim rješenjem osim ulaganja velike količine vremena pred kraj projekta.
-Ipak iz ovoga imali smo priliku naučiti lekcije o važnosti komunikacije unutar tima i redovitih sastanaka koje ćemo primijeniti na budućim projektima.
+Dva su ključna izazova s kojima smo se morali suočiti prilikom izrade projekta.
+
+Prvi izazov je manjak inicijative pri radu nekih članova tima i manjak suradnje. Zbog toga, komponente je teže povezivati i više se vremena gubi na popravljanje grešaka i prilagođavanje. Manji broj članova u timu i veliki nerazmjer uloženog truda među članovima tima stvara velike izazove koje nismo adekvatno riješili dovoljno brzo.
+
+Drugi izazov su kašnjenja izrada funkcionalnosti, zbog kojih je teže poštovati vremenske rokove i veliki je napor nadoknaditi izgubljeno vrijeme netom prije predaje. Tome se ne može doskočiti naknadnim rješenjem, osim ulaganja velike količine vremena pred kraj projekta.
+
+Ipak, iz ovoga imali smo priliku naučiti lekcije o važnosti komunikacije unutar tima i redovitih sastanaka koje ćemo primijeniti na budućim projektima.
