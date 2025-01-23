@@ -16,7 +16,7 @@ U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja prema predlo�
 |Marko Vukadin      | backend                 |
 |Lovre Rančev       | frontend                |
 |Bruno Tudor        | frontend                |
-|Jelena Glasovac    | graphic design, vođenje, dizajn baze podataka |
+|Jelena Glasovac    | vođenje, dizajn baze podataka, pisanje dokumentacije |
 |Bruno Ševčenko     | pisanje dokumentacije   |
 
 ### 2. sastanak
