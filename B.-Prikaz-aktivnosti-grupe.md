@@ -109,10 +109,8 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 - Bruno Tudor
 
 - Bruno Š
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
-projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
-za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
-na stavku Contributors.
+![image](https://github.com/user-attachments/assets/4dcf368c-082a-40e4-a6cb-5b0489f7cfff)
+
 
 # Ključni izazovi i rješenja
 
