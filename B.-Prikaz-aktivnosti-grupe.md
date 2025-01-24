@@ -92,14 +92,22 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 
 # Dijagram pregleda promjena 
 
-![image](https://github.com/user-attachments/assets/ab31cd35-446e-47a6-b848-f015cf660328)
 - Mauro Mohorovičić
+![image](https://github.com/user-attachments/assets/ab31cd35-446e-47a6-b848-f015cf660328)
 
-![image](https://github.com/user-attachments/assets/550e470c-dfdb-42e6-a8b0-089b39b0aa0e)
+
 - Marko Vukadin
+![image](https://github.com/user-attachments/assets/550e470c-dfdb-42e6-a8b0-089b39b0aa0e)
 
 
+- Jelena Glasovac
+![image](https://github.com/user-attachments/assets/7ff0b841-f765-4474-b9c9-5aa66ade32ad)
 
+- Lovre Rančev
+
+- Bruno Tudor
+
+- Bruno Š
 Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
 projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
 za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
