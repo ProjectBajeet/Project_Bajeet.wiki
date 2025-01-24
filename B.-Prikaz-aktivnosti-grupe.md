@@ -92,7 +92,9 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 
 # Dijagram pregleda promjena 
 
-_dio 2. revizije_
+![image](https://github.com/user-attachments/assets/ab31cd35-446e-47a6-b848-f015cf660328)
+- Mauro Mohorovičić
+
 
 Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
 projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
