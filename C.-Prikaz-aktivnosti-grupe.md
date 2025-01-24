@@ -74,7 +74,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Dijagram aktivnosti                | 2               | 0                 | 0            | 0              | 0           | 0             |
 | Dijagram komponenti                | 1.5             | 0                 | 0            | 0              | 0           | 0             |
 | Korištene tehnologije i alati      | 3.5             | 0                 | 0            | 0              | 0           | 0             |
-| Ispitivanje programskog rješenja   | 0               | 0                 | 0            | 0              | 0           | 2             |
+| Ispitivanje programskog rješenja   | 0               | 0                 | 0            | 0              | 0           | 6             |
 | Dijagram razmještaja               | 1.5             | 0                 | 0            | 0              | 0           | 0             |
 | Upute za puštanje u pogon          | 0               | 0                 | 0            | 5              | 0           | 0             |
 | Dnevnik sastajanja                 | 1.5             | 0                 | 0            | 0              | 0           | 0             |
@@ -85,10 +85,10 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Izrada baze podataka               | 0               | 1                 | 0            | 0              | 0           | 0             |
 | Frontend (ostalo)                  | 0               | 30                 | 3            | 0              | 15          | 5             |
 | Spajanje s bazom podataka          | 0               | 1                 | 0            | 0              | 0           | 0             |
-| Backend                            | 0               | 105               | 0            | 0              | 0           | 5             |
-| Deploy                             | 0               | 0                 | 0            | 0              | 0           | 10            |
+| Backend                            | 0               | 105               | 0            | 0              | 0           | 17             |
+| Deploy                             | 0               | 0                 | 0            | 0              | 0           | 14            |
 | Izrada prezentacije projekta i uređivanje finalne verzije dokumentacije       | 3               | 0                 | 0            | 0              | 0           | 0             |
-| **TOTAL**                          | **45**          | **144**           | **17**       | **31**         | **18**      | **21**        |
+| **TOTAL**                          | **45**          | **144**           | **17**       | **31**         | **18**      | **41**        |
 
 # Dijagram pregleda promjena 
 
