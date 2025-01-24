@@ -21,7 +21,7 @@
 |  1.6 | Dodane upute za produkcijsku konfiguraciju backenda i frontenda<br>Dodane upute za održavanje aplikacije<br>Ažuriran dijagram razreda | Bruno Ševčenko | 23.1.2025. |
 |  1.7 | Ažurirani alati i tehnologije<br>Ažurirana tablica aktivnosti | Jelena Glasovac | 23.1.2025. |
 |  1.8 | Dodan dijagram stanja i pripadajući opis | Jelena Glasovac | 24.1.2025. |
-|  2.0 | Dodani dijagram "Contributors" sa GitHuba, osvježena tablica doprinosa | Jelena Glasovac | 24.1.2025. |
+|  2.0 | Dodani dijagram "Contributors" sa GitHuba, osvježena tablica doprinosa, ispravljen pravopis u nekim poglavljima | Jelena Glasovac | 24.1.2025. |
  
 
 
