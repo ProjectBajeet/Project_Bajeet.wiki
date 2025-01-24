@@ -103,13 +103,17 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 - Jelena Glasovac
 ![image](https://github.com/user-attachments/assets/7ff0b841-f765-4474-b9c9-5aa66ade32ad)
 
+
 - Lovre Rančev
 ![image](https://github.com/user-attachments/assets/7ae35615-a7e5-4356-91e2-7ddfcf38b6bb)
 
-- Bruno Tudor
 
-- Bruno Š
+- Bruno Ševčenko
 ![image](https://github.com/user-attachments/assets/4dcf368c-082a-40e4-a6cb-5b0489f7cfff)
+
+
+- Bruno Tudor
+![image](https://github.com/user-attachments/assets/45e710c4-8e9d-41e9-9751-fcbc8086f3d1)
 
 
 # Ključni izazovi i rješenja
