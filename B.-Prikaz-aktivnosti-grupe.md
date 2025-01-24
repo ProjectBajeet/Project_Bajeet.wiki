@@ -95,6 +95,10 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 ![image](https://github.com/user-attachments/assets/ab31cd35-446e-47a6-b848-f015cf660328)
 - Mauro Mohorovičić
 
+![image](https://github.com/user-attachments/assets/550e470c-dfdb-42e6-a8b0-089b39b0aa0e)
+- Marko Vukadin
+
+
 
 Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
 projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
