@@ -60,7 +60,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 
 | Aktivnost                          | Jelena Glasovac | Mauro Mohorovičić | Lovre Rančev | Bruno Ševčenko | Bruno Tudor | Marko Vukadin |
 |:-----------------------------------|:----------------|:------------------|:-------------|:---------------|:------------|:--------------|
-| Upravljanje projektom              | 10               | 5                 | 3            | 6              | 3           | 3             |
+| Upravljanje projektom              | 11              | 5                 | 3            | 6              | 3           | 3             |
 | Opis projektnog zadatka            | 1               | 0                 | 0            | 4              | 0           | 0             |
 | Funkcionalni zahtjevi              | 1               | 0                 | 0            | 5              | 0           | 0             |
 | Opis pojedinih obrazaca            | 0               | 0                 | 0            | 4              | 0           | 0             |
@@ -70,7 +70,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Arhitektura i dizajn sustava       | 2               | 1                 | 0            | 2              | 0           | 0             |
 | Baza podataka                      | 5               | 0                 | 0            | 0              | 0           | 1             |
 | Dijagram razreda                   | 3               | 0                 | 0            | 2              | 0           | 0             |
-| Dijagram stanja                    | 0               | 0                 | 0            | 0              | 0           | 0             |
+| Dijagram stanja                    | 1               | 0                 | 0            | 0              | 0           | 0             |
 | Dijagram aktivnosti                | 2               | 0                 | 0            | 0              | 0           | 0             |
 | Dijagram komponenti                | 1.5             | 0                 | 0            | 0              | 0           | 0             |
 | Korištene tehnologije i alati      | 3.5             | 0                 | 0            | 0              | 0           | 0             |
@@ -88,7 +88,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Backend                            | 0               | 85                | 0            | 0              | 0           | 5             |
 | Deploy                             | 0               | 0                 | 0            | 0              | 0           | 10            |
 | Izrada prezentacije projekta       | 2               | 0                 | 0            | 0              | 0           | 0             |
-| **TOTAL**                          | **40**          | **94**            | **14**       | **31**         | **18**      | **21**        |
+| **TOTAL**                          | **42**          | **94**            | **14**       | **31**         | **18**      | **21**        |
 
 # Dijagram pregleda promjena 
 
